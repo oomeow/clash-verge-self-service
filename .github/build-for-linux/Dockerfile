@@ -1,4 +1,4 @@
-FROM rust:latest@sha256:a089a104fd16213868771886c1975112d67643045402da01cdce676090f1bd44
+FROM rust:latest@sha256:81a87d0b3d296888fc77f27fa8cd09a17b211a77f029254cbd6e67d148ec4539
 COPY entrypoint.sh /entrypoint.sh
 RUN chmod a+x /entrypoint.sh
 ENTRYPOINT ["/entrypoint.sh"] 
